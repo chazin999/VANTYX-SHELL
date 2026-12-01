@@ -1,12 +1,14 @@
 # VANTYX
 
+<p align="center"><img src="assets/vantyx-logo.svg" alt="Logo do VANTYX" width="180"></p>
+
 VANTYX é uma shell de desktop para Wayland, escrita em QML sobre Quickshell. O repositório contém superfícies Wayland executáveis; não é um site ou mockup.
 
 Umbriel e Niri são os compositores-alvo. A shell roda sobre eles e usa layer-shell para desenhar painéis. O compositor continua responsável por janelas, layouts, workspaces, entrada e telas.
 
 ## Instalação
 
-Depois que o repositório estiver público, instale com:
+Instale com:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/chazin999/VANTYX-SHELL/main/install.sh | bash

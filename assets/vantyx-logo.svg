@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="field" x1="72" y1="66" x2="440" y2="454" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171C29"/>
+      <stop offset="1" stop-color="#090C12"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="116" y1="122" x2="387" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8FF76"/>
+      <stop offset=".52" stop-color="#8EEFA2"/>
+      <stop offset="1" stop-color="#63DCE8"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="97" y1="119" x2="421" y2="396" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8FF76" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#63DCE8" stop-opacity=".15"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="488" height="488" rx="132" fill="url(#field)"/>
+  <rect x="13" y="13" width="486" height="486" rx="131" stroke="#A8C7D5" stroke-opacity=".16" stroke-width="2"/>
+  <ellipse cx="256" cy="256" rx="187" ry="111" transform="rotate(-43 256 256)" stroke="url(#orbit)" stroke-width="3" stroke-dasharray="146 28 54 28"/>
+  <circle cx="389" cy="113" r="8" fill="#D8FF76"/>
+  <circle cx="120" cy="383" r="6" fill="#63DCE8"/>
+  <path d="M112 123h105l39 111 39-111h105l-96 267c-10 27-26 41-48 41s-38-14-48-41l-96-267Z" fill="url(#mark)"/>
+  <path d="m188 185 68 187 68-187h-36l-32 89-32-89h-36Z" fill="#10151D" fill-opacity=".96"/>
+  <path d="M128 137h72m112 0h72" stroke="#F4FFD7" stroke-opacity=".46" stroke-width="4" stroke-linecap="round"/>
+</svg>
