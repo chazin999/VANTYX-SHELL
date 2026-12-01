@@ -1,0 +1,8 @@
+// Inclua este arquivo no topo de ~/.config/niri/config.kdl:
+// include "vantyx.kdl"
+spawn-at-startup "vantyx" "start"
+
+binds {
+    Super+Space { spawn "qs" "ipc" "call" "vantyx" "toggleLauncher"; }
+    Super+Comma { spawn "qs" "ipc" "call" "vantyx" "toggleSettings"; }
+}

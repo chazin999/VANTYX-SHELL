@@ -1,0 +1,7 @@
+# Mescle estas chaves nas tabelas existentes; não repita uma tabela TOML.
+[general]
+autostart = ["vantyx start"]
+
+[keybinds]
+"Mod+Space" = "spawn qs ipc call vantyx toggleLauncher"
+"Mod+Comma" = "spawn qs ipc call vantyx toggleSettings"
