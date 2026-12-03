@@ -1,0 +1,4 @@
+# Serviço PAM opcional do VANTYX LockScreen.
+# Revise a pilha PAM login da sua distribuição antes de instalar manualmente.
+auth    include    login
+account include    login
