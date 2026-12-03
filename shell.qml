@@ -39,6 +39,8 @@ ShellRoot {
             layout: root.layout
             onLauncherRequested: root.launcherOpen = !root.launcherOpen
             onSettingsRequested: root.settingsOpen = !root.settingsOpen
+            onControlCenterRequested: controlCenter.toggle()
+            onNotificationsRequested: notificationHistory.toggle()
         }
     }
 
@@ -56,6 +58,14 @@ ShellRoot {
         onTerminalSelected: value => root.terminalIndex = value
         onClosed: root.settingsOpen = false
     }
+
+    // ---- Fase 1-2: fundação de tema + novos painéis ----
+    // (NotificationService.qml é singleton e sobe sozinho assim que
+    // NotificationPopups/NotificationHistory o referenciam.)
+    ControlCenter { id: controlCenter }
+    NotificationPopups { }
+    NotificationHistory { id: notificationHistory }
+    Dock { }
 
     IpcHandler {
         target: "vantyx"

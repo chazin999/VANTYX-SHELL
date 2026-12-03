@@ -7,6 +7,8 @@ PanelWindow {
     id: bar
     signal launcherRequested()
     signal settingsRequested()
+    signal controlCenterRequested()
+    signal notificationsRequested()
     property string compositor: ""
     property string layout: "Órbita"
     anchors { top: true; left: true; right: true }
@@ -29,7 +31,7 @@ PanelWindow {
         spacing: 10
 
         Button {
-            text: "V"
+            text: "⊞"
             width: 34; height: 34
             anchors.verticalCenter: parent.verticalCenter
             onClicked: bar.launcherRequested()
@@ -51,7 +53,7 @@ PanelWindow {
             anchors.verticalCenter: parent.verticalCenter
             color: "#c8cad3"
         }
-        Item { width: Math.max(0, bar.width - 520); height: 1 }
+        Item { width: Math.max(0, bar.width - 610); height: 1 }
         Label {
             text: Qt.formatDateTime(clock.date, "HH:mm")
             anchors.verticalCenter: parent.verticalCenter
@@ -59,12 +61,28 @@ PanelWindow {
             font.bold: true
         }
         Button {
+            text: "🔔"
+            width: 34; height: 34
+            anchors.verticalCenter: parent.verticalCenter
+            onClicked: bar.notificationsRequested()
+            ToolTip.visible: hovered
+            ToolTip.text: "Notificações · Super+M"
+        }
+        Button {
+            text: "◧"
+            width: 34; height: 34
+            anchors.verticalCenter: parent.verticalCenter
+            onClicked: bar.controlCenterRequested()
+            ToolTip.visible: hovered
+            ToolTip.text: "Central de controle · Super+N"
+        }
+        Button {
             text: "⚙"
             width: 36; height: 34
             anchors.verticalCenter: parent.verticalCenter
             onClicked: bar.settingsRequested()
             ToolTip.visible: hovered
-            ToolTip.text: "Configurações VANTYX · Super+vírgula"
+            ToolTip.text: "Configurações · Super+vírgula"
         }
     }
     SystemClock { id: clock; precision: SystemClock.Minutes }

@@ -43,13 +43,18 @@ No Umbriel, mescle `integrations/umbriel-vantyx.toml` às tabelas existentes. A 
 - Launcher de aplicativos baseado nos arquivos `.desktop` instalados.
 - Painel de configurações com salvamento de layout, teclado, idioma e terminal em `~/.config/vantyx/config.json`.
 - Detecção da sessão Umbriel/Niri e ação de overview por IPC.
+- Central de controle para Wi-Fi, Bluetooth, notificações, luz noturna, volume, brilho, perfis de energia e ações da sessão.
+- Histórico de notificações, pop-ups via serviço de notificações do Quickshell e dock de aplicativos.
+- Tema compartilhado com paleta configurável em `~/.config/vantyx/colors.json` e exemplo em `assets/colors.example.json`.
 - Integração de instalação do IRIS, que continua rodando dentro do terminal e também funciona em SSH, tmux e TTY.
 
 A instalação do IRIS usa o instalador oficial. Ative sugestões na shell interativa com `iris setup` ou siga a seção de instalação do [IRIS](https://github.com/versenilvis/IRIS).
 
-## Próximas camadas da shell
+A central de controle usa `nmcli`, `bluetoothctl`, `dunstctl`, `wlsunset`, `wpctl`, `brightnessctl` e `powerprofilesctl`, conforme os recursos disponíveis no sistema. A ausência de um comando afeta apenas o controle correspondente.
 
-Dock, histórico de notificações, central de controle, bloqueio, wallpapers, mídia, bandeja, áudio, rede, widgets, editor Fastfetch/Neofetch e integração completa de workspaces ainda precisam ser implementados. Este primeiro código é um começo funcional da shell, não a promessa de que esses módulos já estão prontos.
+## Bloqueio de tela
+
+`LockScreen.qml` usa `WlSessionLock` e autenticação PAM. Ele fica fora da inicialização padrão até que o serviço PAM `vantyx-lock` seja revisado para a distribuição e instalado manualmente. O exemplo em `integrations/pam.d/vantyx-lock` não é instalado pelo script; não copie configurações PAM sem conferir a pilha local. Não há comando IPC para desbloquear sem autenticação.
 
 ## Desenvolvimento
 
