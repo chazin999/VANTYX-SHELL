@@ -5,4 +5,6 @@ spawn-at-startup "vantyx" "start"
 binds {
     Super+Space { spawn "qs" "ipc" "call" "vantyx" "toggleLauncher"; }
     Super+Comma { spawn "qs" "ipc" "call" "vantyx" "toggleSettings"; }
+    Super+N { spawn "qs" "ipc" "call" "controlcenter" "toggle"; }
+    Super+M { spawn "qs" "ipc" "call" "notifications" "toggle"; }
 }
