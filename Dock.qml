@@ -86,7 +86,7 @@ PanelWindow {
                     Text {
                         anchors.centerIn: parent
                         font.pixelSize: 18
-                        color: win.modelData.activated ? Theme.onPrimary : Theme.text
+                        color: win.modelData.activated ? Theme.foregroundOnPrimary : Theme.text
                         text: (win.modelData.appId || win.modelData.title || "?").substring(0, 1).toUpperCase()
                     }
 
