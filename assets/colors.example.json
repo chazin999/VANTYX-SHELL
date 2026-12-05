@@ -4,7 +4,7 @@
   "surface": "#242230",
   "surfaceVariant": "#2e2b3d",
   "primary": "#b9a2ff",
-  "onPrimary": "#1b1a22",
+  "foregroundOnPrimary": "#1b1a22",
   "accent": "#7ee8c7",
   "text": "#eae6f5",
   "subtext": "#9c97b3",
