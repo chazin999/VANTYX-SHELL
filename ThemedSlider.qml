@@ -34,7 +34,7 @@ Slider {
         radius: 8
         color: Theme.primary
         border.width: 2
-        border.color: Theme.onPrimary
+        border.color: Theme.foregroundOnPrimary
 
         Behavior on x { enabled: !control.pressed; NumberAnimation { duration: Theme.animFast } }
     }
