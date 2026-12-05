@@ -40,14 +40,14 @@ Item {
                 anchors.horizontalCenter: parent.horizontalCenter
                 text: root.icon
                 font.pixelSize: 20
-                color: root.active ? Theme.onPrimary : Theme.text
+                color: root.active ? Theme.foregroundOnPrimary : Theme.text
             }
 
             Text {
                 anchors.horizontalCenter: parent.horizontalCenter
                 text: root.label
                 font.pixelSize: 11
-                color: root.active ? Theme.onPrimary : Theme.subtext
+                color: root.active ? Theme.foregroundOnPrimary : Theme.subtext
             }
         }
 
