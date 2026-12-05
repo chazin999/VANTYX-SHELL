@@ -37,7 +37,7 @@ Singleton {
     property color surface:        adapter.surface
     property color surfaceVariant: adapter.surfaceVariant
     property color primary:        adapter.primary
-    property color onPrimary:      adapter.onPrimary
+    property color foregroundOnPrimary:      adapter.foregroundOnPrimary
     property color accent:         adapter.accent
     property color text:           adapter.text
     property color subtext:        adapter.subtext
@@ -86,7 +86,7 @@ Singleton {
             property string surface:        "#242230"
             property string surfaceVariant: "#2e2b3d"
             property string primary:        "#b9a2ff"
-            property string onPrimary:      "#1b1a22"
+            property string foregroundOnPrimary:      "#1b1a22"
             property string accent:         "#7ee8c7"
             property string text:           "#eae6f5"
             property string subtext:        "#9c97b3"
