@@ -266,7 +266,7 @@ PanelWindow {
                         Text {
                             anchors.centerIn: parent
                             font.pixelSize: 11
-                            color: root.powerProfile === modelData ? Theme.onPrimary : Theme.text
+                            color: root.powerProfile === modelData ? Theme.foregroundOnPrimary : Theme.text
                             text: modelData === "power-saver" ? "Economia"
                                 : modelData === "balanced" ? "Equilibrado" : "Desempenho"
                         }
